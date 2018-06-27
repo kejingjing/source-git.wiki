@@ -27,6 +27,7 @@ git push 命令中的 -u 表示将本地 master 分支的上游分支设置为 g
 
 在github上最热门好评高的ROS相关功能包
 https://blog.csdn.net/zhangrelay/article/details/52403003
+https://blog.csdn.net/ZhangRelay/article/details/77284883
 
 
 ROS讲座 关于ROS2和Gazebo C++ in Open Source Robotics
