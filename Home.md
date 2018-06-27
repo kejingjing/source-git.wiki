@@ -22,3 +22,8 @@ git push 命令中的 -u 表示将本地 master 分支的上游分支设置为 g
 注意：[]和()之间不能有空格，添加完后要运行gitbook init就会在对应的目录下生成对应的.md文件，然后在这些文件中添加内容
 
 链接：https://www.jianshu.com/p/3dd6a421d284
+
+
+
+在github上最热门好评高的ROS相关功能包
+https://blog.csdn.net/zhangrelay/article/details/52403003
