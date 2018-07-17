@@ -2,27 +2,48 @@ https://blog.csdn.net/shuzfan/article/details/44592599
 
 
 
-Image denoising
-Image coding
-Image demosaicing
-Image interpolation and Superresolution
-RGBD image processing
-Image segmentationparsing and matting
-Image deblurring
-Blind image deblurring
-Texture synthesis
-Image inpainting
-PDE-based image processing
-Image quality assessment
-Biometrics
-Gradient-domain image processing
-Video coding
-TextureShapeImage classification
-Object detectionrecognition
-Image registrationmosaicingOFE
-Actioneventscene recognition
-Visual tracking
-SaliencyObjectness Detection
+Image denoising  
+
+Image coding  
+
+Image demosaicing  
+
+Image interpolation and Superresolution  
+
+RGBD image processing  
+
+Image segmentationparsing and matting  
+
+Image deblurring  
+
+Blind image deblurring  
+
+Texture synthesis  
+
+Image inpainting  
+
+PDE-based image processing  
+
+Image quality assessment  
+
+Biometrics  
+
+Gradient-domain image processing  
+
+Video coding  
+
+TextureShapeImage classification  
+
+Object detectionrecognition  
+
+Image registrationmosaicingOFE  
+
+Actioneventscene recognition  
+
+Visual tracking  
+
+SaliencyObjectness Detection  
+
 Low rank methods
 Deep Learning
 Manifold learning and embedding
