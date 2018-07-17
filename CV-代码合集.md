@@ -44,12 +44,18 @@ Visual tracking
 
 SaliencyObjectness Detection  
 
-Low rank methods
-Deep Learning
-Manifold learning and embedding
+Low rank methods  
+
+Deep Learning  
+
+Manifold learning and embedding  
+
 Wavelets and frames
+
 Compressed Sensing
+
 HDR imaging
+
 Biomedical Imaging
 D Phase Unwrapping
 DTI and fiber tractography
